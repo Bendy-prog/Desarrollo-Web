@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos del Desarrollo Web</title>
+    <link rel="stylesheet" href="Diseño.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Desarrollo Web</div>
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#subtemas">Conceptos</a></li>
+                <li><a href="#linea-tiempo">Evolución</a></li>
+                <li><a href="#especificaciones">Especificaciones</a></li>
+                <li><a href="#fuentes">Fuentes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contenedor-imagen-principal">
+        <img src="html.png" alt="Código HTML y Estructura" class="imagen-hero">
+    </div>
+
+    <main class="contenedor">
+
+        <section id="introduccion" class="seccion-intro">
+            <h1>Fundamentos del Desarrollo Web</h1>
+            <p class="subtitulo">Definición · Estructura · Partes · Historia</p>
+            <hr class="divisor">
+            <p class="texto-informativo">
+                El desarrollo web abarca las actividades necesarias para crear y mantener sitios y aplicaciones accesibles por la World 
+                Wide Web. La investigación reciente combina definición, arquitectura técnica y una fuerte mirada histórica: 
+                desde los primeros sitios estáticos de los años noventa hasta las aplicaciones dinámicas e impulsadas por inteligencia 
+                artificial que dominan la web actual. Esta disciplina es clave para la presencia digital continua, la comunicación global,
+                 el comercio electrónico y la entrega de servicios e información a escala planetaria.
+            </p>
+        </section>
+
+        <section id="subtemas" class="seccion-subtemas">
+            <h2>✦ Conceptos Clave ✦</h2>
+
+            <article class="bloque-informativo">
+                <h3>1. Qué es el Desarrollo Web</h3>
+                <p>
+                    El desarrollo web es el conjunto de tareas orientadas a diseñar, construir y mantener sitios y aplicaciones web. 
+                    Abarca la programación tanto del lado del cliente como del servidor, la configuración de redes y, con frecuencia, 
+                    la gestión de contenidos. No se trata únicamente de escribir código: implica entender los objetivos del proyecto, 
+                    el público al que se dirige y las tecnologías que mejor se adaptan a cada necesidad.
+                </p>
+                <p>
+                    Su importancia radica en que hoy toda organización, negocio o proyecto necesita presencia digital para operar. 
+                    Un sitio web funciona las 24 horas del día, los 7 días de la semana, permitiendo comunicación, comercio y entrega de 
+                    información a escala global sin las limitaciones del espacio físico.
+                </p>
+            </article>
+
+            <article class="bloque-informativo">
+                <h3>2. Estructura y Arquitectura del Desarrollo Web</h3>
+                <p>
+                    La Web funciona sobre una arquitectura cliente–servidor: cuando un usuario abre un navegador y visita un sitio, el navegador actúa como cliente y envía una solicitud al servidor, que responde con los datos necesarios para renderizar la página. En muchos casos esta comunicación Medicare involucra también una base de datos donde se almacena la información del sitio.
+                </p>
+                <p>
+                    A nivel más amplio, la arquitectura de la Web se apoya en protocolos estándar como HTTP, que define cómo se transfieren los datos, y en modelos que conciben la Web como un espacio de información universal construido sobre la infraestructura de Internet.
+                </p>
+                <p>
+                    El proceso de desarrollo sigue fases bien definidas: planificación (estrategia, objetivos y requisitos),
+                     diseño (maquetas, navegación, prototipos), implementación (front-end, back-end, base de datos), 
+                        pruebas y optimización, y finalmente despliegue y mantenimiento continuo del sistema.
+                </p>
+            </article>
+
+            <article class="bloque-informativo">
+                <h3>3. Partes Básicas y Componentes de una Página Web</h3>
+                <p>
+                    Una página web se compone de contenido, estructura, presentación y, en la gran mayoría de los escenarios modernos, de partes interactivas. La ingeniería y el desarrollo web describen estas partes fundamentales mediante el uso combinado de HTML, CSS y JavaScript, los cuales se organizan meticulosamente en secciones visuales y bloques reutilizables.
+                </p>
+                <p>
+                    <strong>Estructura y el Esqueleto de la Página:</strong> La estructura se define estrictamente con HTML, encargado de organizar todo el contenido en un árbol de elementos conocido como DOM (Document Object Model). Utilizando etiquetas específicas para encabezados, párrafos, listas e imágenes, se delimitan las zonas estructurales típicas de la interfaz:
+                </p>
+                <p>
+                    • <em>Encabezado (header):</em> Ubicado en la zona superior, contiene el logo, el menú principal y los elementos clave de identidad.<br>
+                    • <em>Cuerpo (body / main):</em> El núcleo visual donde se despliega el contenido principal como texto, imágenes y formularios.<br>
+                    • <em>Barra lateral:</em> Bloque destinado a la navegación adicional, menús secundarios o bloques informativos complementarios.<br>
+                    • <em>Pie de página (footer):</em> Zona de cierre que agrupa datos de contacto, derechos de autor y enlaces de carácter legal.
+                </p>
+                <p>
+                    Por lo general, los sitios web articulan esta anatomía a partir de una página principal de inicio que enlaza orgánicamente con el resto del ecosistema 
+                    digital.
+                </p>
+                <p>
+                    <strong>Presentación y Diseño Estilizado:</strong> La apariencia visual y la maquetación se controlan de forma centralizada a través de CSS 
+                    (Hojas de Estilo en Cascada). Este lenguaje define las tipografías, colores, márgenes y layouts avanzados mediante sistemas de rejillas (Grid) y 
+                    contenedores elásticos (Flexbox). Con la evolución de la web, una proporción cada vez mayor de los elementos del estándar HTML se dedican exclusivamente a 
+                    optimizar el diseño, la maquetación y la adaptación responsiva en múltiples dispositivos.
+                </p>
+                <p>
+                    <strong>Interactividad y Componentes Encapsulados:</strong> JavaScript introduce el comportamiento dinámico y reactivo a la interfaz, gestionando 
+                    eventos en formularios, menús desplegables y efectos visuales avanzados. En el desarrollo contemporáneo, las páginas se descomponen en <em>componentes de 
+                        maquetación (layout components)</em>: bloques de código modulares y reutilizables —como tarjetas, widgets o secciones— que pueden anidarse y 
+                        recombinarse eficientemente. Gracias a los <em>Web Components</em> y los elementos personalizados de HTML5, es posible encapsular de forma independiente 
+                        la estructura, el estilo y el comportamiento dentro de nuevas etiquetas hechas a medida.
+                </p>
+            </article>
+
+            <article id="linea-tiempo" class="bloque-informativo">
+                <h3>4. Línea del Tiempo: Evolución de la Web</h3>
+                <div class="contenedor-linea">
+                    <div class="linea-eje"></div>
+                    
+                    <div class="hito">
+                        <div class="hito-punto"></div>
+                        <div class="hito-contenido">
+                            <h4>Orígenes & Web 1.0</h4>
+                            <h5>Años 80 - 90</h5>
+                            <p>Nacimiento de los protocolos HTTP y HTML en el CERN bajo la premisa de crear un espacio universal de información. Predominan los sitios puramente estáticos e informativos de solo lectura, donde el usuario consume contenido de forma pasiva.</p>
+                        </div>
+                    </div>
+
+                    <div class="hito">
+                        <div class="hito-punto"></div>
+                        <div class="hito-contenido">
+                            <h4>Web 2.0</h4>
+                            <h5>Mediados de los 2000</h5>
+                            <p>Aparición de plataformas dinámicas, redes sociales, blogs y entornos colaborativos. La Web se vuelve bidireccional, participativa y social, permitiendo que los propios usuarios generen e intercambien datos en tiempo real.</p>
+                        </div>
+                    </div>
+
+                    <div class="hito">
+                        <div class="hito-punto"></div>
+                        <div class="hito-contenido">
+                            <h4>Web 3.0</h4>
+                            <h5>Años 2010 en adelante</h5>
+                            <p>Evolución hacia la web semántica y la estructuración avanzada de la información para que sea comprensible por las máquinas. Se integran tecnologías de personalización profunda, inteligencia artificial y arquitecturas descentralizadas.</p>
+                        </div>
+                    </div>
+
+                    <div class="hito">
+                        <div class="hito-punto"></div>
+                        <div class="hito-contenido">
+                            <h4>Web 4.0 y más allá</h4>
+                            <h5>Era Actual</h5>
+                            <p>Focalizada en la inteligencia ubicua, sistemas móviles redundantes, ecosistemas masivos de Internet de las cosas (IoT) y automatización adaptativa. La ingeniería web propone metodologías rigurosas para mitigar la complejidad de los entornos actuales.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section id="especificaciones" class="seccion-tabla">
+            <h2>✦ Especificaciones Técnicas ✦</h2>
+            <div class="contenedor-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Entorno</th>
+                            <th>Tecnologías Base</th>
+                            <th>Propósito Operativo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Front-end</td>
+                            <td>HTML5, CSS3, JavaScript</td>
+                            <td>Renderizado visual, estilos adaptativos e interactividad directa</td>
+                        </tr>
+                        <tr>
+                            <td>Back-end</td>
+                            <td>Node.js, Python, PHP</td>
+                            <td>Procesamiento de peticiones, lógica interna y seguridad</td>
+                        </tr>
+                        <tr>
+                            <td>Bases de Datos</td>
+                            <td>MySQL, PostgreSQL, MongoDB</td>
+                            <td>Almacenamiento persistente y gestión estructural de datos</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="fuentes" class="seccion-fuentes">
+            <hr class="divisor">
+            <h2>✦ Fuentes ✦</h2>
+            <div class="fuentes-grid">
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 1</span>
+                    <p>Luján Mora, S. (2002). <em>Programación de aplicaciones web: historia, principios básicos y clientes web.</em> 
+                        Editorial Club Universitario.</p>
+                </div>
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 2</span>
+                    <p>MDN Web Docs. (2024). <em>Introduction to the Web.</em> Mozilla Developer Network. https://developer.mozilla.org</p>
+                </div>
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 3</span>
+                    <p>Berners-Lee, T., Cailliau, R., Loutonen, A., Nielsen, H. F., & Secret, A. (1994). The World-Wide Web. <em>Communications of the ACM, 37</em>(8), 76–82.</p>
+                </div>
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 4</span>
+                    <p>O'Reilly, T. (2005). <em>What is Web 2.0: Design patterns and business models for the next generation of software.</em> O'Reilly Media.</p>
+                </div>
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 5</span>
+                    <p>Pressman, R. S., & Lowe, D. (2009). <em>Web Engineering: A Practitioner's Approach.</em> McGraw-Hill.</p>
+                </div>
+                <div class="fuente-card">
+                    <span class="fuente-num">Fuente 6</span>
+                    <p>W3C. (2023). <em>Architecture of the World Wide Web, Volume One.</em> World Wide Web Consortium. https://www.w3.org/TR/webarch/</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="Funcionalidad.js"></script>
+</body>
+</html>
